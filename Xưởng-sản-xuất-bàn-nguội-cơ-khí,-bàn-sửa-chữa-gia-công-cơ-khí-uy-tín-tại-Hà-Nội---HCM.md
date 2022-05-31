@@ -1,4 +1,4 @@
-[Bàn nguội cơ khí, bàn thao tác cơ khí, bàn gia công cơ khí, bàn sửa chữa cơ khí, bàn làm việc cơ khí, bàn làm nguội cơ khí khí ](https://npro.vn/danh-muc/ban-nguoi-co-khi-npro/) với kiểu dáng đẹp, tiện lợi đa dạng kích cỡ và tải trọng chuyên dùng trong các trung tâm chăm sóc ô tô, các xưởng cơ khí, nhà máy sản xuất
+[Bàn nguội cơ khí, bàn thao tác cơ khí, bàn gia công cơ khí, bàn sửa chữa cơ khí, bàn làm việc cơ khí, bàn làm nguội cơ khí khí ](https://npro.vn/danh-muc/ban-nguoi-co-khi/) với kiểu dáng đẹp, tiện lợi đa dạng kích cỡ và tải trọng chuyên dùng trong các trung tâm chăm sóc ô tô, các xưởng cơ khí, nhà máy sản xuất
 
 ![Bàn nguội cơ khí, bàn thao tác cơ khí, bàn gia công cơ khí, bàn sửa chữa cơ khí, bàn làm việc cơ khí, bàn làm nguội cơ khí khí](https://bit.ly/3wYEd18)
 
@@ -27,7 +27,7 @@ Cần tư vấn miễn phí hoặc đặt hàng, vui lòng liên hệ
 
 **Tel/Zalo:** Mr. Bắc( 0937.590.252 ) - Mr. Nam( 0961.045.770)
 
-Website: https://npro.vn/danh-muc/ban-nguoi-co-khi-npro/
+Website: https://npro.vn/danh-muc/ban-nguoi-co-khi/
 
 ![Bàn nguội cơ khí, bàn thao tác cơ khí, bàn gia công cơ khí, bàn sửa chữa cơ khí, bàn làm việc cơ khí, bàn làm nguội cơ khí khí](https://bit.ly/3N4dUxA)
 
